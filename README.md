@@ -9,7 +9,7 @@ A Python text-processing library (counting, case conversion, URL slugs, text sta
 
 ## Context
 
-- Course: TODO(Davy) (course name and school)
+- Course: Open Source
 - Period: from 2 October to 24 November 2026 (first commit to the 1.0.0 release)
 - Team: Davy Nziengui, with a contribution from Emilie-Th (`text_statistics()`, added through a fork and a pull request)
 - Workflow: one issue per change, one branch and one pull request per issue, protected `main` branch (merged only when the CI passes)
