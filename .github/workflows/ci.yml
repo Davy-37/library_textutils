@@ -52,7 +52,7 @@ jobs:
           cache-dependency-path: pyproject.toml
 
       - name: Install the package with its development tools
-        run: python -m pip install -e ".[dev]"
+        run: make install
 
       - name: Run the tests with coverage
-        run: pytest --cov=textutils --cov-report=term-missing
+        run: make test
