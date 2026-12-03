@@ -7,6 +7,13 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- A `Makefile` with `install`, `test`, `lint`, `format`, `build` and `clean` targets.
+
+### Changed
+- The CI installs and tests the package through `make install` and `make test`.
+- The README describes the context, the architecture, the results and the limitations.
+
 ## [1.0.0] - 2026-11-24
 
 First stable release.
